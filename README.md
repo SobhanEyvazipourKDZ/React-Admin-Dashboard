@@ -256,9 +256,3 @@ http://localhost:3000
 - [ ] Connect to a real backend API
 - [ ] Authentication and protected routes
 - [ ] Analytics page
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" alt="section divider" />
-
-## 👨‍💻 Author
-
-**Sobhan Eyvazipour**
